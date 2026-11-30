@@ -61,7 +61,7 @@ I'm a **third-year software engineering student at ESISA in Fez, Morocco**. I bu
     <td width="50%" valign="top">
       <h4>👥 Mon CRM</h4>
       <sub><b>MERN client manager</b></sub>
-      <p>Client management app to add, search and track customers by status (prospect, client, inactive), with a validated REST API (400/404/409 handling) and separate frontend/backend deployments on Vercel.</p>
+      <p>Client management app to add, search and track customers by status (prospect, client, inactive), backed by a validated REST API (400/404/409 handling).</p>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white" /><br/>
       <a href="https://github.com/abdelbasset98/gestion-etudiant">Code</a>
     </td>
@@ -81,15 +81,6 @@ I'm a **third-year software engineering student at ESISA in Fez, Morocco**. I bu
     </td>
   </tr>
 </table>
-
----
-
-### 📊 GitHub activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abdelbasset98&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=8b5cf6&text_color=c9d1d9&count_private=true&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=abdelbasset98&hide_border=true&background=0d1117&ring=22d3ee&fire=8b5cf6&currStreakLabel=22d3ee&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak" />
-</p>
 
 ---
 
