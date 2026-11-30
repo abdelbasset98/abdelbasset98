@@ -99,10 +99,6 @@ Third-year **software engineering student at ESISA** (Fez, Morocco) and **full-s
   <img src="https://streak-stats.demolab.com?user=abdelbasset98&hide_border=true&background=03050a&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=64748B&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=1E293B" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abdelbasset98&bg_color=03050a&color=7dd3fc&line=38bdf8&point=ffffff&area=true&area_color=0ea5e9&hide_border=true&custom_title=Contribution%20activity" alt="Contribution graph" />
-</p>
-
 ## 🏅 Certifications
 
 - **Professional Networking for Career Growth** — HP LIFE (2026)
