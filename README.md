@@ -64,7 +64,7 @@ I'm a **third-year software engineering student at ESISA in Fez, Morocco**. I bu
       <sub><b>MERN client manager</b></sub>
       <p>Client management app to add, search and track customers by status (prospect, client, inactive), backed by a validated REST API (400/404/409 handling).</p>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white" /><br/>
-      <a href="https://github.com/abdelbasset98/gestion-etudiant">Code</a>
+      <a href="https://github.com/abdelbasset98/mon-crm">Code</a>
     </td>
     <td width="50%" valign="top">
       <h4>📝 Text Editor</h4>
