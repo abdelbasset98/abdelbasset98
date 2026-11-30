@@ -1,96 +1,127 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:22d3ee,50:4f8cff,100:8b5cf6&text=Abdelbasset%20EL%20Mountassir&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=Software%20Engineering%20Student%20%C2%B7%20Full-Stack%20MERN%20Developer&descAlignY=58&descSize=17&animation=fadeIn" alt="Abdelbasset EL Mountassir" width="100%" />
-
 <a href="https://abdelbasset.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=560&lines=I+build+full-stack+web+apps+with+MERN;Turning+real+business+problems+into+software;3rd-year+software+engineering+student+%40+ESISA;Open+to+internships+%26+collaborations" alt="Typing intro" />
+  <img src="./assets/cover.svg" alt="Abdelbasset EL Mountassir — Software Engineering student and full-stack MERN developer" width="100%" />
 </a>
 
-<p>
-  <a href="https://abdelbasset.vercel.app"><img src="https://img.shields.io/badge/Portfolio-abdelbasset.vercel.app-22d3ee?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/abdelbasset-elmountassir-4271a6395"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:abdelbassetelmountassir@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-</div>
-
----
-
-### 👋 About me
-
-I'm a **third-year software engineering student at ESISA in Fez, Morocco**. I build full-stack web applications and enjoy turning real business problems into working software.
-
-- 🏭 **Interned at Cerdelec**, where I co-built **StockFlow**, a stock management platform (MERN) for an industrial company
-- 🧑‍💼 **President of Club Future Elite** at ESISA, plus communications manager at the ESISA Sports Club and BDE member
-- 🌱 Currently learning **C#**
-- 💬 Languages: Arabic · French · English
-- 📫 Open to **internships, freelance work and collaborations**
-
----
-
-### 🛠️ Tech stack
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,js,html,css,sass,vite&theme=dark" alt="Frontend" /><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,vercel&theme=dark" alt="Backend" /><br/>
-  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,cs,matlab&theme=dark" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,idea&theme=dark" alt="Tools" />
+  <a href="https://abdelbasset.vercel.app"><b>PORTFOLIO</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/abdelbasset-elmountassir-4271a6395"><b>LINKEDIN</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:abdelbassetelmountassir@gmail.com"><b>EMAIL</b></a>
 </p>
 
----
+<br/>
 
-### 🚀 Featured projects
+## 01 — The story
+
+> *I build software the way a portrait is shot: one clear subject, nothing wasted.*
+
+Third-year software engineering student at **ESISA**, Fez. I build full-stack web apps and turn real business problems into working software. This summer I co-built **StockFlow**, a stock management platform, for an industrial company during my internship at **Cerdelec**.
+
+Off the keyboard, I lead **Club Future Elite** as President, run communications for the **ESISA Sports Club**, and sit on the **BDE**.
+
+Currently learning **C#**. Speaking Arabic, French and English.
+
+<br/>
+
+## 02 — Selected work
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📦 StockFlow</h4>
-      <sub><b>Internship project · Cerdelec</b></sub>
-      <p>Stock management platform that replaced manual tracking: dashboard, per-product movement history, purchase orders with invoices, delivery notes, low-stock alerts, Excel/PDF exports and an audit trail. JWT auth with role-based access.</p>
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /><br/>
-      <sub>🔒 Private client repository</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🌐 Portfolio</h4>
-      <sub><b>React · Three.js</b></sub>
-      <p>My personal site with an interactive 3D hero, tilt cards, scroll animations and a mobile-first layout. All content is data-driven from one file.</p>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white" /><br/>
-      <a href="https://abdelbasset.vercel.app">Live site</a> · <a href="https://github.com/abdelbasset98/myprtfolio">Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>👥 Mon CRM</h4>
-      <sub><b>MERN client manager</b></sub>
-      <p>Client management app to add, search and track customers by status (prospect, client, inactive), backed by a validated REST API (400/404/409 handling).</p>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white" /><br/>
-      <a href="https://github.com/abdelbasset98/mon-crm">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>📝 Text Editor</h4>
-      <sub><b>Java desktop app</b></sub>
-      <p>Swing text editor with undo/redo, font and color controls, live word/line/character counts, UTF-8 and Windows-1252 support, and full keyboard shortcuts.</p>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Swing-5382A1?style=flat-square" /><br/>
-      <a href="https://github.com/abdelbasset98/TextEditor">Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h4>♟️ Online 3D Chess <sub>· team project</sub></h4>
-      <p>Multiplayer 3D chess game in C++ with a chess engine written from scratch, an AI with three difficulty levels (negamax + alpha-beta), Blender-modelled pieces rendered with raylib, and a self-hosted online mode (Docker + MariaDB). Built with a team of four.</p>
-      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" /> <img src="https://img.shields.io/badge/raylib-000000?style=flat-square" /> <img src="https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" />
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+**N°1 &nbsp; STOCKFLOW**<br/>
+<sub>INTERNSHIP · CERDELEC</sub>
+
+A stock platform that replaced manual tracking: movement history, purchase orders with invoices, delivery notes, low-stock alerts, Excel/PDF exports and an audit trail. JWT auth with role-based access.
+
+`MongoDB` `Express` `React` `Node.js`<br/>
+<sub>🔒 Private client repository</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**N°2 &nbsp; PORTFOLIO**<br/>
+<sub>REACT · THREE.JS</sub>
+
+My personal site: an interactive 3D hero, tilt cards, scroll animations and a mobile-first layout, all driven from one data file.
+
+`React` `Three.js` `Sass`<br/>
+<a href="https://abdelbasset.vercel.app"><sub><b>VIEW LIVE →</b></sub></a> &nbsp; <a href="https://github.com/abdelbasset98/myprtfolio"><sub><b>CODE →</b></sub></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**N°3 &nbsp; MON CRM**<br/>
+<sub>MERN · CLIENT MANAGER</sub>
+
+Add, search and track clients by status, on top of a validated REST API with clear 400 / 404 / 409 errors.
+
+`React` `Vite` `Express` `MongoDB Atlas`<br/>
+<a href="https://github.com/abdelbasset98/mon-crm"><sub><b>CODE →</b></sub></a>
+
+</td>
+<td width="50%" valign="top">
+
+**N°4 &nbsp; TEXT EDITOR**<br/>
+<sub>JAVA · DESKTOP</sub>
+
+A Swing editor with undo/redo, typography and color controls, live word and line counts, UTF-8 support and full keyboard shortcuts.
+
+`Java` `Swing`<br/>
+<a href="https://github.com/abdelbasset98/TextEditor"><sub><b>CODE →</b></sub></a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**N°5 &nbsp; ONLINE 3D CHESS**<br/>
+<sub>C++ · TEAM OF FOUR</sub>
+
+Multiplayer 3D chess with an engine written from scratch, an AI on three levels (negamax + alpha-beta), Blender-modelled pieces rendered with raylib, and a self-hosted online mode on Docker and MariaDB.
+
+`C++` `raylib` `Blender` `Docker` `MariaDB`
+
+</td>
+</tr>
 </table>
 
----
+<br/>
 
-### 🏅 Certifications
+## 03 — The toolkit
 
-- **Professional Networking for Career Growth** — HP LIFE (Mar 2026)
+<p>
+  <img src="https://img.shields.io/badge/React-0a0a0a?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/JavaScript-0a0a0a?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-0a0a0a?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS-0a0a0a?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/Sass-0a0a0a?style=for-the-badge&logo=sass&logoColor=white" alt="Sass" />
+  <img src="https://img.shields.io/badge/Node.js-0a0a0a?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-0a0a0a?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/MongoDB-0a0a0a?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/MySQL-0a0a0a?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Java-0a0a0a?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-0a0a0a?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-0a0a0a?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C++-0a0a0a?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C%23_·_learning-f5f5f5?style=for-the-badge&logo=dotnet&logoColor=0a0a0a" alt="C# (learning)" />
+  <img src="https://img.shields.io/badge/Git-0a0a0a?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-0a0a0a?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/Vercel-0a0a0a?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
 
-<div align="center">
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:8b5cf6,50:4f8cff,100:22d3ee&section=footer" width="100%" alt="" />
+## 04 — Credits
 
-</div>
+**Leadership** &nbsp;—&nbsp; President, Club Future Elite · Communications Manager, ESISA Sports Club · Member, BDE<br/>
+**Certification** &nbsp;—&nbsp; Professional Networking for Career Growth, HP LIFE (2026)
+
+<br/>
+
+<p align="center">
+  <sub>— FEZ, MOROCCO · OPEN TO INTERNSHIPS & COLLABORATIONS —</sub>
+</p>
