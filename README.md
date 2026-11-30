@@ -22,6 +22,7 @@ I'm a **third-year software engineering student at ESISA in Fez, Morocco**. I bu
 
 - 🏭 **Interned at Cerdelec**, where I co-built **StockFlow**, a stock management platform (MERN) for an industrial company
 - 🧑‍💼 **President of Club Future Elite** at ESISA, plus communications manager at the ESISA Sports Club and BDE member
+- 🌱 Currently learning **C#**
 - 💬 Languages: Arabic · French · English
 - 📫 Open to **internships, freelance work and collaborations**
 
@@ -32,7 +33,7 @@ I'm a **third-year software engineering student at ESISA in Fez, Morocco**. I bu
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,js,html,css,sass,vite&theme=dark" alt="Frontend" /><br/>
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,vercel&theme=dark" alt="Backend" /><br/>
-  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,matlab&theme=dark" alt="Languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,cs,matlab&theme=dark" alt="Languages" /><br/>
   <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,idea&theme=dark" alt="Tools" />
 </p>
 
