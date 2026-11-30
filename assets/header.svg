@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460">
+<defs>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#30363d" stroke-opacity=".35" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="glow1" cx=".15" cy=".1" r=".6"><stop offset="0" stop-color="#1f6feb" stop-opacity=".35"/><stop offset="1" stop-color="#1f6feb" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow2" cx=".85" cy=".9" r=".55"><stop offset="0" stop-color="#238636" stop-opacity=".22"/><stop offset="1" stop-color="#238636" stop-opacity="0"/></radialGradient>
+  <linearGradient id="accent" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#3fb950"/></linearGradient>
+  <style>
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif}
+    .mono{font-family:'SF Mono',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace}
+    @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    @keyframes in{from{opacity:0}to{opacity:1}}
+    @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+    @keyframes pulse{0%{r:5;opacity:1}100%{r:13;opacity:0}}
+    .u1{animation:up .7s .05s ease-out both} .u2{animation:up .7s .15s ease-out both}
+    .u3{animation:up .7s .25s ease-out both} .u4{animation:up .7s .35s ease-out both}
+    .u5{animation:up .7s .45s ease-out both}
+    .win{animation:in .8s .2s both}
+    .ln{animation:in .4s ease-out both}
+    .cur{animation:blink 1.1s steps(1) infinite}
+    .ring{animation:pulse 1.8s ease-out infinite}
+  </style>
+</defs>
+<rect width="1280" height="460" rx="16" fill="#0d1117"/>
+<rect width="1280" height="460" rx="16" fill="url(#grid)"/>
+<rect width="1280" height="460" rx="16" fill="url(#glow1)"/>
+<rect width="1280" height="460" rx="16" fill="url(#glow2)"/>
+<rect x=".5" y=".5" width="1279" height="459" rx="16" fill="none" stroke="#30363d"/>
+
+<!-- left -->
+<g class="sans">
+  <g class="u1">
+    <rect x="56" y="64" width="196" height="30" rx="15" fill="#3fb950" fill-opacity=".12" stroke="#3fb950" stroke-opacity=".45"/>
+    <circle class="ring" cx="76" cy="79" r="5" fill="none" stroke="#3fb950" stroke-width="2"/>
+    <circle cx="76" cy="79" r="5" fill="#3fb950"/>
+    <text x="90" y="84" font-size="13.5" font-weight="600" fill="#7ee787">Open to internships</text>
+  </g>
+  <text class="u2" x="54" y="160" font-size="52" font-weight="800" fill="#f0f6fc" letter-spacing="-1.5">Abdelbasset</text>
+  <text class="u2" x="54" y="218" font-size="52" font-weight="800" fill="#f0f6fc" letter-spacing="-1.5">EL Mountassir</text>
+  <rect class="u3" x="56" y="240" width="72" height="4" rx="2" fill="url(#accent)"/>
+  <text class="u3" x="56" y="282" font-size="21" font-weight="600" fill="#c9d1d9">Software Engineering Student</text>
+  <text class="u3" x="56" y="312" font-size="21" font-weight="600" fill="#58a6ff">Full-Stack MERN Developer</text>
+  <g class="u4" font-size="14.5" fill="#8b949e">
+    <text x="56" y="356">Building full-stack web apps that solve real business problems.</text>
+  </g>
+  <g class="u5 mono" font-size="13">
+    <rect x="56" y="380" width="146" height="30" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="70" y="400" fill="#c9d1d9">📍 Fez, Morocco</text>
+    <rect x="212" y="380" width="104" height="30" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="226" y="400" fill="#c9d1d9">🎓 ESISA</text>
+    <rect x="326" y="380" width="184" height="30" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="340" y="400" fill="#c9d1d9">💼 Intern @ Cerdelec</text>
+  </g>
+</g>
+
+<!-- editor window -->
+<g class="win">
+  <rect x="568" y="64" width="660" height="340" rx="12" fill="#010409" fill-opacity=".85" stroke="#30363d"/>
+  <path d="M568 76a12 12 0 0 1 12-12h636a12 12 0 0 1 12 12v32H568z" fill="#161b22"/>
+  <line x1="568" y1="108" x2="1228" y2="108" stroke="#30363d"/>
+  <circle cx="592" cy="86" r="6" fill="#ff5f56"/><circle cx="612" cy="86" r="6" fill="#ffbd2e"/><circle cx="632" cy="86" r="6" fill="#27c93f"/>
+  <rect x="656" y="72" width="132" height="36" fill="#010409"/>
+  <rect x="656" y="72" width="132" height="2" fill="#58a6ff"/>
+  <text class="mono" x="672" y="95" font-size="13" fill="#c9d1d9">engineer.js</text>
+  <text class="mono" x="1212" y="95" font-size="12" fill="#484f58" text-anchor="end">main ● UTF-8</text>
+  <text class="mono ln" style="animation-delay:0.35s" x="608" y="150" fill="#484f58" font-size="13" text-anchor="end">1</text><text class="mono ln" style="animation-delay:0.35s" x="640" y="150" font-size="14.5" xml:space="preserve"><tspan fill="#ff7b72">const </tspan><tspan fill="#79c0ff">engineer</tspan><tspan fill="#e6edf3"> = {</tspan></text><text class="mono ln" style="animation-delay:0.44s" x="608" y="174" fill="#484f58" font-size="13" text-anchor="end">2</text><text class="mono ln" style="animation-delay:0.44s" x="664" y="174" font-size="14.5" xml:space="preserve"><tspan fill="#e6edf3">name</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#a5d6ff">"Abdelbasset EL Mountassir"</tspan><tspan fill="#e6edf3">,</tspan></text><text class="mono ln" style="animation-delay:0.53s" x="608" y="198" fill="#484f58" font-size="13" text-anchor="end">3</text><text class="mono ln" style="animation-delay:0.53s" x="664" y="198" font-size="14.5" xml:space="preserve"><tspan fill="#e6edf3">role</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#a5d6ff">"Software Engineering Student"</tspan><tspan fill="#e6edf3">,</tspan></text><text class="mono ln" style="animation-delay:0.62s" x="608" y="222" fill="#484f58" font-size="13" text-anchor="end">4</text><text class="mono ln" style="animation-delay:0.62s" x="664" y="222" font-size="14.5" xml:space="preserve"><tspan fill="#e6edf3">school</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#a5d6ff">"ESISA, Fez"</tspan><tspan fill="#e6edf3">,</tspan><tspan fill="#8b949e">   // 3rd year</tspan></text><text class="mono ln" style="animation-delay:0.71s" x="608" y="246" fill="#484f58" font-size="13" text-anchor="end">5</text><text class="mono ln" style="animation-delay:0.71s" x="664" y="246" font-size="14.5" xml:space="preserve"><tspan fill="#e6edf3">stack</tspan><tspan fill="#e6edf3">: [</tspan><tspan fill="#a5d6ff">"React"</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#a5d6ff">"Node.js"</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#a5d6ff">"Express"</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#a5d6ff">"MongoDB"</tspan><tspan fill="#e6edf3">],</tspan></text><text class="mono ln" style="animation-delay:0.80s" x="608" y="270" fill="#484f58" font-size="13" text-anchor="end">6</text><text class="mono ln" style="animation-delay:0.80s" x="664" y="270" font-size="14.5" xml:space="preserve"><tspan fill="#e6edf3">languages</tspan><tspan fill="#e6edf3">: [</tspan><tspan fill="#a5d6ff">"Java"</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#a5d6ff">"Python"</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#a5d6ff">"C++"</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#a5d6ff">"SQL"</tspan><tspan fill="#e6edf3">],</tspan></text><text class="mono ln" style="animation-delay:0.89s" x="608" y="294" fill="#484f58" font-size="13" text-anchor="end">7</text><text class="mono ln" style="animation-delay:0.89s" x="664" y="294" font-size="14.5" xml:space="preserve"><tspan fill="#e6edf3">learning</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#a5d6ff">"C#"</tspan><tspan fill="#e6edf3">,</tspan></text><text class="mono ln" style="animation-delay:0.98s" x="608" y="318" fill="#484f58" font-size="13" text-anchor="end">8</text><text class="mono ln" style="animation-delay:0.98s" x="664" y="318" font-size="14.5" xml:space="preserve"><tspan fill="#e6edf3">experience</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#a5d6ff">"Software Dev Intern @ Cerdelec"</tspan><tspan fill="#e6edf3">,</tspan></text><text class="mono ln" style="animation-delay:1.07s" x="608" y="342" fill="#484f58" font-size="13" text-anchor="end">9</text><text class="mono ln" style="animation-delay:1.07s" x="664" y="342" font-size="14.5" xml:space="preserve"><tspan fill="#e6edf3">openToWork</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#ffa657">true</tspan><tspan fill="#e6edf3">,</tspan></text><text class="mono ln" style="animation-delay:1.16s" x="608" y="366" fill="#484f58" font-size="13" text-anchor="end">10</text><text class="mono ln" style="animation-delay:1.16s" x="640" y="366" font-size="14.5" xml:space="preserve"><tspan fill="#e6edf3">};</tspan></text>
+  <rect class="cur" x="662" y="351" width="9" height="19" fill="#58a6ff"/>
+</g>
+</svg>
