@@ -23,7 +23,7 @@ Third-year **software engineering student at ESISA** (Fez, Morocco) and **full-s
 
 - 🏭 **Software Development Intern @ Cerdelec** (Jul–Aug 2026): co-built **StockFlow**, a stock management platform for an industrial company
 - 🧠 Built an **SSH log analyser** in Python: ingestion → processing → dashboard, with IP geolocation
-- 🎯 **President of Club Future Elite**, Communications Manager at the **ESISA Sports Club**, member of the **BDE**
+- 🎯 **President of Club Future Elite**, Communications Manager at the **BDS (Bureau des Sports)**, member of the **BDE**
 - 🌱 Currently learning **C#**
 - 💬 Arabic · French · English
 
