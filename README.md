@@ -5,7 +5,7 @@
 <div align="center">
 
 <a href="https://abdelbasset.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Full-stack+engineer+in+the+making;MongoDB+%C2%B7+Express+%C2%B7+React+%C2%B7+Node.js;Turning+real+business+problems+into+software;Currently+learning+C%23;Open+to+internships+%26+collaborations" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Full-stack+engineer+in+the+making;MongoDB+%C2%B7+Express+%C2%B7+React+%C2%B7+Node.js;Turning+real+business+problems+into+software;Java+%C2%B7+Python+%C2%B7+C%23+%C2%B7+C%2B%2B;Open+to+internships+%26+collaborations" alt="Typing intro" />
 </a>
 
 <p>
@@ -24,7 +24,6 @@ Third-year **software engineering student at ESISA** (Fez, Morocco) and **full-s
 - 🏭 **Software Development Intern @ Cerdelec** (Jul–Aug 2026): co-built **StockFlow**, a stock management platform for an industrial company
 - 🧠 Built an **SSH log analyser** in Python: ingestion → processing → dashboard, with IP geolocation
 - 🎯 **President of Club Future Elite**, Communications Manager at the **BDS (Bureau des Sports)**, member of the **BDE**
-- 🌱 Currently learning **C#**
 - 💬 Arabic · French · English
 
 ## 🛠️ Tech stack
